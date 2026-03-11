@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме Junior QA Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .skill-badge {
+            @apply bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium mr-2 mb-2 inline-block;
+        }
+        .section-title {
+            @apply text-xl font-bold text-gray-800 border-b-2 border-blue-500 pb-1 mb-4 flex items-center;
+        }
+        .section-title i { @apply mr-2 text-blue-500; }
+    </style>
+</head>
+<body class="bg-gray-100 py-10 px-4">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-lg overflow-hidden">
+        <!-- Header -->
+        <header class="bg-slate-800 text-white p-8 flex flex-col md:flex-row items-center">
+            <div class="mb-6 md:mb-0 md:mr-8">
+                <!-- Контейнер для фото -->
+                <div class="w-40 h-40 rounded-full border-4 border-blue-500 overflow-hidden bg-gray-200 flex items-center justify-center">
+                    <!-- Замініть src на посилання на ваше фото або залиште іконку -->
+                    <i class="fa-solid fa-user text-6xl text-gray-400"></i>
+                    <!-- <img src="your-photo.jpg" alt="Фото профілю" class="w-full h-full object-cover"> -->
+                </div>
+            </div>
+            <div class="text-center md:text-left flex-1">
+                <h1 class="text-4xl font-extrabold uppercase tracking-tight">Ігор Міненко</h1>
+                <p class="text-blue-400 text-xl font-semibold mt-1">Junior QA Engineer (Manual)</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-6 text-sm">
+                    <div class="flex items-center justify-center md:justify-start">
+                        <i class="fa-solid fa-envelope w-5"></i>
+                        <span class="ml-2">igorminenko744@gmail.com</span>
+                    </div>
+                    <div class="flex items-center justify-center md:justify-start">
+                        <i class="fa-solid fa-phone w-5"></i>
+                        <span class="ml-2">+380 63 849 05 23</span>
+                    </div>
+                    <div class="flex items-center justify-center md:justify-start">
+                        <i class="fa-brands fa-linkedin w-5"></i>
+                        <span class="ml-2">www.linkedin.com/in/ihor-minenko-a48701380</span>
+                    </div>
+                    <div class="flex items-center justify-center md:justify-start">
+                        <i class="fa-solid fa-location-dot w-5"></i>
+                        <span class="ml-2">Харків, Україна</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left Column -->
+            <div class="lg:col-span-2">
+                <!-- Summary -->
+                <section class="mb-8">
+                    <h2 class="section-title"><i class="fa-solid fa-circle-user"></i>Про себе</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        Прискіпливий до деталей Junior QA Engineer з глибоким розумінням теорії тестування ПЗ. 
+                        Маю практичний досвід створення тестової документації (тест-плани, тест-кейси, чек-листи) 
+                        та пошуку дефектів під час інтенсивного навчання. Швидко опановую нові інструменти та прагну 
+                        забезпечувати високу якість продукту через системний підхід до тестування.
+                    </p>
+                </section>
+
+                <!-- Projects -->
+                <section class="mb-8">
+                    <h2 class="section-title"><i class="fa-solid fa-flask"></i>Навчальні проекти</h2>
+                    
+                    <div class="mb-6">
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-bold text-lg text-gray-800">Тестування E-commerce платформи</h3>
+                            <span class="text-sm text-gray-500 italic text-right">01/2024 - 03/2024</span>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-2 font-medium">Роль: Manual QA Trainee</p>
+                        <ul class="list-disc ml-5 text-gray-600 text-sm space-y-1">
+                            <li>Проведення функціонального, регресійного та UI тестування веб-сайту.</li>
+                            <li>Створення 50+ тест-кейсів та 10+ баг-репортів у Jira.</li>
+                            <li>Перевірка API запитів через Postman (GET, POST).</li>
+                            <li>Використання Chrome DevTools для аналізу помилок в консолі та мережі.</li>
+                        </ul>
+                    </div>
+
+                    </section>
+
+                <!-- Education -->
+                <section>
+                    <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i>Освіта</h2>
+                    <div class="mb-4">
+                        <h3 class="font-bold text-gray-800">Курс: Softweare testing engineer</h3>
+                        <p class="text-sm text-gray-600 italic">Skill Up 2019</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-800">Бакалавр комп'ютерні науки і технології </h3>
+                        <p class="text-sm text-gray-600 italic">ХНУРЕ |2025 по т.ч.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column (Sidebar) -->
+            <div class="bg-gray-50 p-6 rounded-lg">
+                <!-- Skills -->
+                <section class="mb-8">
+                    <h2 class="text-lg font-bold text-gray-800 mb-4 border-b pb-2">Технічні навички</h2>
+                    <div class="flex flex-wrap">
+                        <span class="skill-badge">SDLC / STLC</span>
+                        <span class="skill-badge">Test Documentation</span>
+                        <span class="skill-badge">Jira / Trello</span>
+                        <span class="skill-badge">Postman (API)</span>
+                        <span class="skill-badge">SQL (Basic)</span>
+                        <span class="skill-badge">Chrome DevTools</span>
+                        <span class="skill-badge">HTML / CSS</span>
+                        <span class="skill-badge">Charles Proxy</span>
+                        <span class="skill-badge">Git</span>
+                    </div>
+                </section>
+
+                <!-- Languages -->
+                <section class="mb-8">
+                    <h2 class="text-lg font-bold text-gray-800 mb-4 border-b pb-2">Мови</h2>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex justify-between">
+                            <span>Українська</span>
+                            <span class="font-semibold">Рідна</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Англійська</span>
+                            <span class="font-semibold text-blue-600">B1 (Intermediate)</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Soft Skills -->
+                <section>
+                    <h2 class="text-lg font-bold text-gray-800 mb-4 border-b pb-2">Soft Skills</h2>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i>Аналітичне мислення</li>
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i>Увага до деталей</li>
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i>Командна робота</li>
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i>Критичне мислення</li>
+                    </ul>
+                </section>
+
+                <!-- Links -->
+                <section class="mt-8">
+                    <h2 class="text-lg font-bold text-gray-800 mb-4 border-b pb-2">Портфоліо</h2>
+                    <a href="https://github.com/Kenny737/QA-Portfolio" class="text-blue-500 text-sm underline block mb-1 hover:text-blue-700">
+                        <i class="fa-brands fa-github mr-1"></i> GitHub Портфоліо 
+                    </a>
+                  
+                </section>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-gray-100 p-4 text-center text-gray-500 text-xs">
+            
+        </footer>
+    </div>
+
+</body>
+</html>
